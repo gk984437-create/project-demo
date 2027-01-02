@@ -1,3 +1,3 @@
 # project-demo
 This is my first git repository
-Author - Gautam singh
+Author - Gautam (kumar)
